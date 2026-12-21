@@ -1,10 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/night.svg">
-  <img alt="Targaryen" src="./assets/day.svg" width="100%">
-</picture>
-
-I build [TypeScript tooling for San](https://github.com/Taragryen/san-content-mapper) and [native macOS apps](https://github.com/Taragryen/reelflow).
-
 ### Recent pull requests
 
 <!-- prs:start -->
