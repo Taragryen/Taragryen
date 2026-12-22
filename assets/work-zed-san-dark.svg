@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 220" width="416" height="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', sans-serif">
+<rect width="416" height="220" rx="8" fill="#151b23"/>
+<rect x="28" y="42" width="58" height="8" rx="4" fill="#f0f6fc"/><rect x="94" y="42" width="34" height="8" rx="4" fill="#3d444d"/><rect x="136" y="42" width="72" height="8" rx="4" fill="#3d444d"/>
+<rect x="48" y="64" width="44" height="8" rx="4" fill="#e8604c"/><rect x="100" y="64" width="88" height="8" rx="4" fill="#3d444d"/>
+<rect x="48" y="86" width="70" height="8" rx="4" fill="#3d444d"/><rect x="126" y="86" width="30" height="8" rx="4" fill="#f0f6fc"/>
+<rect x="28" y="108" width="64" height="8" rx="4" fill="#f0f6fc"/>
+<text x="28" y="172" font-size="17" font-weight="600" fill="#f0f6fc">zed-san</text>
+<text x="28" y="194" font-size="14" fill="#9198a1">San syntax highlighting for Zed</text>
+</svg>

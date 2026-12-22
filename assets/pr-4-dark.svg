@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="64">
+<style>
+.row { box-sizing: border-box; height: 64px; display: flex; align-items: center; gap: 14px; border-top: 1px solid #3d444d; font: 12px/18px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif; color: #9198a1; }
+.row svg { flex: none; }
+.main { flex: 1; min-width: 0; }
+.main div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.title { font-size: 15px; line-height: 22px; font-weight: 600; color: #f0f6fc; }
+.side { flex: none; text-align: right; line-height: 20px; font-variant-numeric: tabular-nums; }
+</style>
+<foreignObject width="100%" height="64"><div xmlns="http://www.w3.org/1999/xhtml" class="row"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="#299353" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><path d="M4 5v6"/><circle cx="12" cy="13" r="2"/><path d="M12 11V6q0-3-3-3H8m2-2L8 3l2 2"/></svg><div class="main"><div class="title">Add san-content-mapper</div><div>colinhacks/awesome-content-mappers #1</div></div><div class="side">Open<br/>2026-12-21</div></div></foreignObject>
+</svg>
