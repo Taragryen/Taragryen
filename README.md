@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=2500&amp;color=F0F6FC&amp;vCenter=true&amp;width=420&amp;height=40&amp;lines=Fixing+the+tools+I+use.%3BOne+pull+request+at+a+time."><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=22&amp;duration=3000&amp;pause=2500&amp;color=1F2328&amp;vCenter=true&amp;width=420&amp;height=40&amp;lines=Fixing+the+tools+I+use.%3BOne+pull+request+at+a+time." width="420" alt="Fixing the tools I use. One pull request at a time."></picture>
+
 ### Recent activity
 
 <!-- activity:start -->
