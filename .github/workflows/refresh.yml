@@ -1,4 +1,4 @@
-name: Refresh recent pull requests
+name: Refresh recent activity
 
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-      - name: Read public pull requests
+      - name: Read public activity
         run: node scripts/refresh.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -26,5 +26,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh recent pull requests' -m 'Co-authored-by: Codex <codex@openai.com>'
+          git commit -m 'Refresh recent activity' -m 'Co-authored-by: Codex <codex@openai.com>'
           git push

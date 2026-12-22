@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 220" width="416" height="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', sans-serif">
-<rect width="416" height="220" rx="8" fill="#f6f8fa"/>
-<g fill="#d1d9e0"><path d="M0 50H50a6 6 0 0 1 6 6V104a6 6 0 0 1-6 6H0Z"/><rect x="72" y="36" width="132" height="88" rx="6" fill="#1f2328"/><rect x="220" y="50" width="90" height="60" rx="6"/><path d="M416 50H332a6 6 0 0 0-6 6V104a6 6 0 0 0 6 6H416Z"/></g>
-<path d="M131 68v24l20-12Z" fill="#e8604c" stroke="#e8604c" stroke-width="3" stroke-linejoin="round"/>
-<text x="28" y="172" font-size="17" font-weight="600" fill="#1f2328">reelflow</text>
-<text x="28" y="194" font-size="14" fill="#59636e">Photo and video slideshows for macOS</text>
-</svg>

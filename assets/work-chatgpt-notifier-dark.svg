@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 220" width="416" height="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', sans-serif">
-<rect width="416" height="220" rx="8" fill="#151b23"/>
-<rect x="28" y="71" width="8" height="18" rx="4" fill="#f0f6fc"/><rect x="50" y="62" width="8" height="36" rx="4" fill="#f0f6fc"/><rect x="72" y="50" width="8" height="60" rx="4" fill="#f0f6fc"/><rect x="94" y="59" width="8" height="42" rx="4" fill="#f0f6fc"/><rect x="116" y="40" width="8" height="80" rx="4" fill="#e8604c"/><rect x="138" y="55" width="8" height="50" rx="4" fill="#f0f6fc"/><rect x="160" y="46" width="8" height="68" rx="4" fill="#f0f6fc"/><rect x="182" y="65" width="8" height="30" rx="4" fill="#f0f6fc"/><rect x="204" y="71" width="8" height="18" rx="4" fill="#f0f6fc"/>
-<text x="28" y="172" font-size="17" font-weight="600" fill="#f0f6fc">chatgpt-notifier</text>
-<text x="28" y="194" font-size="14" fill="#9198a1">Hear when ChatGPT finishes</text>
-</svg>
